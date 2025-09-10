@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cuadros Mágicos</title>
+  <script src="cuadro_v04.js"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Birthstone&display=swap');
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+    }
+
+    header {
+      text-align: center;
+      padding: 20px;
+      background-color: #eee;
+    }
+
+    h1 {
+      font-family: "Birthstone", cursive;
+      font-size: 3rem;
+      margin: 0;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 15px;
+      padding: 15px;
+      background-color: #aca6a6;
+    }
+
+    nav label {
+      font-size: 1.2rem;
+    }
+
+    nav input {
+      padding: 5px;
+      font-size: 1rem;
+    }
+
+    nav button {
+      padding: 8px 15px;
+      font-size: 1rem;
+      cursor: pointer;
+      border: none;
+      border-radius: 8px;
+      background-color: navy;
+      color: white;
+    }
+
+    section {
+      background-color: navy;
+      color: white;
+      padding: 30px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .cuadro {
+      background-color: rgba(255, 255, 255, 0.1);
+      border: 2px solid white;
+      border-radius: 12px;
+      padding: 15px;
+      text-align: center;
+      font-size: 1.2rem;
+      box-shadow: 0px 4px 6px rgba(0,0,0,0.3);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Cuadros Mágicos</h1>
+  </header>
+  <nav>
+    <h1 style="color:rgb(126, 114, 12);overflow-y:auto;font-size:2em;">Integrantes: Liliana Rosales Valdéz/Raúl Ricardo Hernández Serrano</h1></nav>
+  
+  </nav>
+  <nav>
+    <label>Encontrar los cuadros mágicos de lado
+      <input id="cuadros" type="number" min="1" max="6" value="3" />
+    </label>
+    <button type="button" onclick="buscarCuadros()">Buscar</button>
+  </nav>
+
+  <section id="soluciones">
+    <pre id="resultados" style="width:60%;height:100%;color:rgb(249, 252, 249);overflow-y:auto;font-size:1.5em;"></pre>
+	
+  </section>
+
+  
+</body>
+</html>
